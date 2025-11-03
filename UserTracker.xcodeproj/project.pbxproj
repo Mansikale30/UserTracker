@@ -6,13 +6,63 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		FC6206C72E881FE30037C1EF /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC6206C62E881FE30037C1EF /* ContentView.swift */; };
+		FC6206D32E8820D50037C1EF /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = FC6206D22E8820D50037C1EF /* FirebaseAuth */; };
+		FC6206D52E8820D50037C1EF /* FirebaseAuthCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = FC6206D42E8820D50037C1EF /* FirebaseAuthCombine-Community */; };
+		FC6206D72E8820D50037C1EF /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = FC6206D62E8820D50037C1EF /* FirebaseCore */; };
+		FC6206D92E8820D50037C1EF /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = FC6206D82E8820D50037C1EF /* FirebaseDatabase */; };
+		FC6206DB2E8820D50037C1EF /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = FC6206DA2E8820D50037C1EF /* FirebaseFirestore */; };
+		FC6206DD2E8820D50037C1EF /* FirebaseFirestoreCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = FC6206DC2E8820D50037C1EF /* FirebaseFirestoreCombine-Community */; };
+		FC6206DF2E8820D50037C1EF /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = FC6206DE2E8820D50037C1EF /* FirebaseStorage */; };
+		FC6206E12E8820D50037C1EF /* FirebaseStorageCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = FC6206E02E8820D50037C1EF /* FirebaseStorageCombine-Community */; };
+		FC6206E42E8821650037C1EF /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC6206E32E8821650037C1EF /* User.swift */; };
+		FC6206E72E8821880037C1EF /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC6206E62E8821880037C1EF /* AuthViewModel.swift */; };
+		FC6206EA2E8821BD0037C1EF /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC6206E92E8821BD0037C1EF /* LoginView.swift */; };
+		FC6206EC2E8821E10037C1EF /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC6206EB2E8821E10037C1EF /* RegisterView.swift */; };
+		FC6206EE2E8821F30037C1EF /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC6206ED2E8821F30037C1EF /* HomeView.swift */; };
+		FC6206F02E8822060037C1EF /* AdminView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC6206EF2E8822060037C1EF /* AdminView.swift */; };
+		FC78C4C72E8A2BF5007F8BDB /* AdminMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC78C4C62E8A2BF5007F8BDB /* AdminMenuView.swift */; };
+		FC78C4C92E8A2C13007F8BDB /* UsersListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC78C4C82E8A2C13007F8BDB /* UsersListView.swift */; };
+		FC78C4CC2E8A2C46007F8BDB /*  UsersViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC78C4CB2E8A2C46007F8BDB /*  UsersViewModel.swift */; };
+		FC85E8272E8A53AF00B2EBB0 /* LocationServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC85E8262E8A53AF00B2EBB0 /* LocationServices.swift */; };
+		FCC1666D2E8AF5AF00F65E20 /* UserMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCC1666C2E8AF5AF00F65E20 /* UserMapView.swift */; };
+		FCC1666F2E8AF5E300F65E20 /* UserLocationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCC1666E2E8AF5E300F65E20 /* UserLocationViewModel.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		FC6206C12E881FE30037C1EF /* UserTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = UserTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FC6206C62E881FE30037C1EF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FC6206E32E8821650037C1EF /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		FC6206E62E8821880037C1EF /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		FC6206E92E8821BD0037C1EF /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		FC6206EB2E8821E10037C1EF /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
+		FC6206ED2E8821F30037C1EF /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		FC6206EF2E8822060037C1EF /* AdminView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminView.swift; sourceTree = "<group>"; };
+		FC78C4C62E8A2BF5007F8BDB /* AdminMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminMenuView.swift; sourceTree = "<group>"; };
+		FC78C4C82E8A2C13007F8BDB /* UsersListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsersListView.swift; sourceTree = "<group>"; };
+		FC78C4CB2E8A2C46007F8BDB /*  UsersViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = " UsersViewModel.swift"; sourceTree = "<group>"; };
+		FC85E8262E8A53AF00B2EBB0 /* LocationServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationServices.swift; sourceTree = "<group>"; };
+		FCC1666C2E8AF5AF00F65E20 /* UserMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserMapView.swift; sourceTree = "<group>"; };
+		FCC1666E2E8AF5E300F65E20 /* UserLocationViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserLocationViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		FC85E8292E8A573700B2EBB0 /* Exceptions for "UserTracker" folder in "UserTracker" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = FC6206C02E881FE30037C1EF /* UserTracker */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		FC6206C32E881FE30037C1EF /* UserTracker */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				FC85E8292E8A573700B2EBB0 /* Exceptions for "UserTracker" folder in "UserTracker" target */,
+			);
 			path = UserTracker;
 			sourceTree = "<group>";
 		};
@@ -23,6 +73,14 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FC6206D32E8820D50037C1EF /* FirebaseAuth in Frameworks */,
+				FC6206D72E8820D50037C1EF /* FirebaseCore in Frameworks */,
+				FC6206E12E8820D50037C1EF /* FirebaseStorageCombine-Community in Frameworks */,
+				FC6206D92E8820D50037C1EF /* FirebaseDatabase in Frameworks */,
+				FC6206DD2E8820D50037C1EF /* FirebaseFirestoreCombine-Community in Frameworks */,
+				FC6206DF2E8820D50037C1EF /* FirebaseStorage in Frameworks */,
+				FC6206DB2E8820D50037C1EF /* FirebaseFirestore in Frameworks */,
+				FC6206D52E8820D50037C1EF /* FirebaseAuthCombine-Community in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,6 +90,10 @@
 		FC6206B82E881FE30037C1EF = {
 			isa = PBXGroup;
 			children = (
+				FC85E8262E8A53AF00B2EBB0 /* LocationServices.swift */,
+				FC6206E82E8821990037C1EF /* Views */,
+				FC6206E52E8821720037C1EF /* ViewModels */,
+				FC6206E22E8821520037C1EF /* Models */,
 				FC6206C32E881FE30037C1EF /* UserTracker */,
 				FC6206C22E881FE30037C1EF /* Products */,
 			);
@@ -43,6 +105,55 @@
 				FC6206C12E881FE30037C1EF /* UserTracker.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		FC6206E22E8821520037C1EF /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FC6206E32E8821650037C1EF /* User.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FC6206E52E8821720037C1EF /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				FC78C4CA2E8A2C27007F8BDB /* Admin */,
+				FC6206E62E8821880037C1EF /* AuthViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		FC6206E82E8821990037C1EF /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				FC78C4C52E8A2BC7007F8BDB /* Admin */,
+				FC6206E92E8821BD0037C1EF /* LoginView.swift */,
+				FC6206EB2E8821E10037C1EF /* RegisterView.swift */,
+				FC6206ED2E8821F30037C1EF /* HomeView.swift */,
+				FC6206EF2E8822060037C1EF /* AdminView.swift */,
+				FC6206C62E881FE30037C1EF /* ContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		FC78C4C52E8A2BC7007F8BDB /* Admin */ = {
+			isa = PBXGroup;
+			children = (
+				FC78C4C62E8A2BF5007F8BDB /* AdminMenuView.swift */,
+				FC78C4C82E8A2C13007F8BDB /* UsersListView.swift */,
+				FCC1666C2E8AF5AF00F65E20 /* UserMapView.swift */,
+			);
+			path = Admin;
+			sourceTree = "<group>";
+		};
+		FC78C4CA2E8A2C27007F8BDB /* Admin */ = {
+			isa = PBXGroup;
+			children = (
+				FC78C4CB2E8A2C46007F8BDB /*  UsersViewModel.swift */,
+				FCC1666E2E8AF5E300F65E20 /* UserLocationViewModel.swift */,
+			);
+			path = Admin;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,6 +176,14 @@
 			);
 			name = UserTracker;
 			packageProductDependencies = (
+				FC6206D22E8820D50037C1EF /* FirebaseAuth */,
+				FC6206D42E8820D50037C1EF /* FirebaseAuthCombine-Community */,
+				FC6206D62E8820D50037C1EF /* FirebaseCore */,
+				FC6206D82E8820D50037C1EF /* FirebaseDatabase */,
+				FC6206DA2E8820D50037C1EF /* FirebaseFirestore */,
+				FC6206DC2E8820D50037C1EF /* FirebaseFirestoreCombine-Community */,
+				FC6206DE2E8820D50037C1EF /* FirebaseStorage */,
+				FC6206E02E8820D50037C1EF /* FirebaseStorageCombine-Community */,
 			);
 			productName = UserTracker;
 			productReference = FC6206C12E881FE30037C1EF /* UserTracker.app */;
@@ -94,6 +213,9 @@
 			);
 			mainGroup = FC6206B82E881FE30037C1EF;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				FC6206D12E8820D50037C1EF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = FC6206C22E881FE30037C1EF /* Products */;
 			projectDirPath = "";
@@ -119,6 +241,19 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FC6206E72E8821880037C1EF /* AuthViewModel.swift in Sources */,
+				FC6206EE2E8821F30037C1EF /* HomeView.swift in Sources */,
+				FC6206C72E881FE30037C1EF /* ContentView.swift in Sources */,
+				FCC1666D2E8AF5AF00F65E20 /* UserMapView.swift in Sources */,
+				FC6206EC2E8821E10037C1EF /* RegisterView.swift in Sources */,
+				FC6206EA2E8821BD0037C1EF /* LoginView.swift in Sources */,
+				FCC1666F2E8AF5E300F65E20 /* UserLocationViewModel.swift in Sources */,
+				FC6206F02E8822060037C1EF /* AdminView.swift in Sources */,
+				FC78C4C92E8A2C13007F8BDB /* UsersListView.swift in Sources */,
+				FC6206E42E8821650037C1EF /* User.swift in Sources */,
+				FC78C4CC2E8A2C46007F8BDB /*  UsersViewModel.swift in Sources */,
+				FC78C4C72E8A2BF5007F8BDB /* AdminMenuView.swift in Sources */,
+				FC85E8272E8A53AF00B2EBB0 /* LocationServices.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -256,6 +391,9 @@
 				DEVELOPMENT_TEAM = U3LZ55TTVT;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = UserTracker/Info.plist;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "App wants to Access Users Location";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "App wants to Access Users Locations";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -266,7 +404,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = OnkarVaidya.UserTracker;
+				PRODUCT_BUNDLE_IDENTIFIER = OnkarVaidya.AttendanceApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -288,6 +426,9 @@
 				DEVELOPMENT_TEAM = U3LZ55TTVT;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = UserTracker/Info.plist;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "App wants to Access Users Location";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "App wants to Access Users Locations";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -298,7 +439,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = OnkarVaidya.UserTracker;
+				PRODUCT_BUNDLE_IDENTIFIER = OnkarVaidya.AttendanceApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -332,6 +473,60 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		FC6206D12E8820D50037C1EF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.3.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		FC6206D22E8820D50037C1EF /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FC6206D12E8820D50037C1EF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		FC6206D42E8820D50037C1EF /* FirebaseAuthCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FC6206D12E8820D50037C1EF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseAuthCombine-Community";
+		};
+		FC6206D62E8820D50037C1EF /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FC6206D12E8820D50037C1EF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		FC6206D82E8820D50037C1EF /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FC6206D12E8820D50037C1EF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		FC6206DA2E8820D50037C1EF /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FC6206D12E8820D50037C1EF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		FC6206DC2E8820D50037C1EF /* FirebaseFirestoreCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FC6206D12E8820D50037C1EF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFirestoreCombine-Community";
+		};
+		FC6206DE2E8820D50037C1EF /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FC6206D12E8820D50037C1EF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		FC6206E02E8820D50037C1EF /* FirebaseStorageCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FC6206D12E8820D50037C1EF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseStorageCombine-Community";
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = FC6206B92E881FE30037C1EF /* Project object */;
 }
